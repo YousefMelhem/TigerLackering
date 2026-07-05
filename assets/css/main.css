@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#__nuxt {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #070d1a;
+  color: #e6edff;
+  font-family: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+@layer components {
+  .mono-label {
+    @apply font-mono uppercase tracking-[0.12em] text-sm text-blue-100;
+  }
+
+  .panel {
+    @apply border border-line bg-panel rounded;
+  }
+
+  .panel-muted {
+    @apply border border-line bg-panel2 rounded;
+  }
+
+  .field {
+    @apply h-12 w-full rounded border border-line bg-ink px-4 text-blue-50 outline-none placeholder:text-slate-500 focus:border-blue;
+  }
+
+  .btn-primary {
+    @apply inline-flex h-12 items-center justify-center gap-2 rounded bg-blue px-5 font-semibold text-navy transition hover:bg-blue-300;
+  }
+
+  .btn-warn {
+    @apply inline-flex h-12 items-center justify-center gap-2 rounded bg-safety px-5 font-semibold text-navy transition hover:bg-orange-400;
+  }
+
+  .btn-ghost {
+    @apply inline-flex h-10 items-center justify-center gap-2 rounded border border-line bg-panel px-4 text-blue-100 transition hover:border-blue hover:text-white;
+  }
+}
